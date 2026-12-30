@@ -1,4 +1,4 @@
-const CACHE_NAME = 'educacion-digital-v4';
+const CACHE_NAME = 'educacion-digital-v5';
 
 // Lista de archivos esenciales que se guardan al instalar la app
 const ARCHIVOS_CACHE = [
